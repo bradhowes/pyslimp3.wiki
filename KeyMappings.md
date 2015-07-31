@@ -22,13 +22,13 @@ if the SlimDevices remote operates with the same key codes or functionality. So,
 | STOP | Stop iTunes playback and rewind to the start of the current track. |
 | PAUSE| Stop iTunes playback and leave the playback position alone. |
 
-## DisplayGenerator
+## DisplayGenerator <a id="DisplayGenerator"></a>
 
 | Key | Action |
 | --- | ------ |
 | LEFT | Exit the current browser and show a prior higher-level browser display |
 
-## PlaybackDisplay
+## PlaybackDisplay <a id="PlaybackDisplay"></a>
 
 Inherits from [DisplayGenerator](#DisplayGenerator).
 
@@ -43,7 +43,7 @@ Inherits from [DisplayGenerator](#DisplayGenerator).
 | FFWD | Fast-forward the playback position when held down, otherwise move to the next track. |
 | DISP | Cycle through the various track info displays: track index (eg. 3/10); elapsed time (eg. +0:23); remaining time (eg -3:33); track duration (eg: 4:56); and blank |
 
-## TextEntry
+## TextEntry <a id="TextEntry"></a>
 
 Inherits from [DisplayGenerator](#DisplayGenerator).
 
@@ -63,7 +63,7 @@ Inherits from [DisplayGenerator](#DisplayGenerator).
 | 8 | cycle through the characters T,U,V,8 |
 | 9 | cycle through the characters W,X,Y,Z,9 |
 
-## RatingDisplay
+## RatingDisplay <a id="RatingDisplay"></a>
 
 Inherits from [DisplayGenerator](#DisplayGenerator).
 
@@ -74,7 +74,7 @@ Inherits from [DisplayGenerator](#DisplayGenerator).
 | DOWN | decrease the rating of the current item |
 | 0-5 | set the rating to 20x the digit pressed (0-100). If the same digit is pressed twice in a row, add 10 to the current rating (half-star) |
 
-## TrackRatingDisplay
+## TrackRatingDisplay <a id="TrackRatingDisplay"></a>
 
 Inherits from [RatingDisplay](#RatingDisplay).
 
@@ -83,7 +83,7 @@ Inherits from [RatingDisplay](#RatingDisplay).
 | PIP | Show a ratings editor for the album of the current track |
 | RIGHT | Show a ratings editor for the album of the current track |
 
-## Browser
+## Browser <a id="Browser"></a>
 
 Inherits from [DisplayGenerator](#DisplayGenerator).
 
@@ -94,7 +94,7 @@ Inherits from [DisplayGenerator](#DisplayGenerator).
 | RIGHT | show a more-detailed (child) display |
 | 0-9 | if there are 10 items or less, treat the digit as an index (0 being 10) and show that item in the browser. Otherwise, treat the digit in a manner similar to that of TextEntry, where a digit maps to the letters of a telephone keypad. This letter is then used in a binary search of the items being browsed, and the first entry found that starts with that character is then shown. |
 
-## ChoiceSetting
+## ChoiceSetting <a id="ChoiceSetting"></a>
 
 Inherits from [Browser](#Browser).
 
@@ -103,7 +103,7 @@ Inherits from [Browser](#Browser).
 | RIGHT | Use the current value as the value of a particular setting |
 | OK | Use the current value as the value of a particular setting |
 
-## PlaylistBrowser
+## PlaylistBrowser <a id="PlaylistBrowser"></a>
 
 Inherits from [Browser](#Browser).
 
