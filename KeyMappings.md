@@ -114,7 +114,7 @@ Inherits from [Browser](#Browser).
 | 0 (zero) | clear the current playlist if it contains tracks, or delete it if it is empty |
 | OK | Make the current playlist the "target" playlist for REC operations. If it is already the "target" playlist, make MBJB the target playlist |
 
-## PlayableBrowser
+## PlayableBrowser <a id="PlayableBrowser"></a>
 
 Inherits from [Browser](#Browser).
 
