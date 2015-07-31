@@ -9,7 +9,7 @@ pressings cycling through the list. Finally, after all of the letters, the numbe
 The Searcher classes support this type of text entry for the search text, and the Browser classes use it to identify
 the item in the browsed set to display.
 
-<table frame="box">
+<table>
 <tr><td align="center"></td><td align="center">ABC</td><td align="center">DEF</td></tr>
 <tr><td align="center">1</td><td align="center">2</td><td align="center">3</td></tr>
 <tr><td align="center">GHI</td><td align="center">JKL</td><td align="center">MNO</td></tr>
