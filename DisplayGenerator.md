@@ -1,5 +1,3 @@
-# Introduction
-
 The DisplayGenerator class defines the interface for provides of SLiMP3 content. It also defines some fundamental key
 mappings that all derived classes obtain for free. At a minimum, a derived class must override the `generate()` method
 in order to return a [Content](Content.html) class that contains the lines to display on the SLiMP3 device.

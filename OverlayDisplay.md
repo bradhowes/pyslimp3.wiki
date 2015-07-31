@@ -1,5 +1,3 @@
-# Introduction
-
 Derived from [DisplayGenerator](DisplayGenerator).
 
 An overlay display is one that temporarily overlays the current display to provide temporary information or access to a
