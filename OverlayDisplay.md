@@ -1,6 +1,6 @@
 # Introduction
 
-Derived from [DisplayGenerator](DisplayGenerator.html).
+Derived from [DisplayGenerator].
 
 An overlay display is one that temporarily overlays the current display to provide temporary information or access to a
 parameter editor, such as the VolumeGenerator used to see and change the iTunes volume. The [Client] class will
